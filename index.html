@@ -3,15 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Golden & Silver Jubilee Invitation</title>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <title>Golden & Silver Jubilee | Hukam Singh & Preeti • Minesh & Ashu</title>
+    <!-- Clean, Royal & Readable Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
     <style>
         :root {
-            --gold: #c59b27;
-            --gold-light: #f3e5ab;
-            --silver: #8a959e;
-            --dark: #2c241b;
-            --cream: #fffdf7;
+            --gold: #b88a2e;
+            --gold-light: #e8cfa0;
+            --gold-bg: #faf6ee;
+            --silver: #6e7c85;
+            --dark: #1f1b16;
+            --cream: #ffffff;
+            --text: #3a342e;
         }
 
         * {
@@ -20,309 +23,453 @@
             box-sizing: border-box;
         }
 
+        html {
+            scroll-behavior: smooth;
+        }
+
         body {
-            font-family: 'Poppins', sans-serif;
-            background-color: #f6f1e6;
-            color: var(--dark);
-            line-height: 1.6;
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--gold-bg);
+            color: var(--text);
+            line-height: 1.7;
             overflow-x: hidden;
+        }
+
+        /* Elegant Typography */
+        h1, h2, h3, .royal-font {
+            font-family: 'Playfair Display', serif;
         }
 
         /* Hero Section */
         .hero {
             min-height: 100vh;
-            background: linear-gradient(180deg, rgba(44, 36, 27, 0.85), rgba(44, 36, 27, 0.72)),
-                        radial-gradient(circle at top, #5c481d, #2c241b);
-            color: var(--cream);
+            position: relative;
+            background: linear-gradient(180deg, rgba(25, 20, 14, 0.72), rgba(25, 20, 14, 0.85)),
+                        url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+            color: #fff;
             display: flex;
             flex-direction: column;
             justify-content: center;
             align-items: center;
             text-align: center;
             padding: 40px 20px;
-            border-bottom: 6px solid var(--gold);
         }
 
-        .subtitle {
-            font-family: 'Cinzel', serif;
-            letter-spacing: 3px;
-            font-size: 0.9rem;
-            color: var(--gold-light);
+        .hero-box {
+            border: 1px solid rgba(232, 207, 160, 0.5);
+            padding: 45px 30px;
+            max-width: 700px;
+            width: 100%;
+            background: rgba(20, 16, 12, 0.45);
+            backdrop-filter: blur(4px);
+            border-radius: 8px;
+        }
+
+        .hero-tag {
+            font-size: 0.8rem;
+            letter-spacing: 4px;
             text-transform: uppercase;
-            margin-bottom: 15px;
+            color: var(--gold-light);
+            margin-bottom: 16px;
         }
 
         .hero h1 {
-            font-family: 'Great Vibes', cursive;
-            font-size: 3.4rem;
+            font-size: 3.1rem;
+            font-weight: 600;
+            color: #fff;
+            line-height: 1.2;
+            margin-bottom: 12px;
+        }
+
+        .hero-names {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.25rem;
             color: var(--gold-light);
-            margin-bottom: 10px;
-            font-weight: 400;
-            text-shadow: 0 2px 10px rgba(0,0,0,0.4);
+            margin: 18px 0;
+            font-style: italic;
         }
 
-        .hero p.date-banner {
-            font-family: 'Cinzel', serif;
-            font-size: 1.15rem;
-            border-top: 1px solid rgba(243, 229, 171, 0.5);
-            border-bottom: 1px solid rgba(243, 229, 171, 0.5);
-            padding: 10px 25px;
-            margin-top: 20px;
-            letter-spacing: 1.5px;
+        .hero-divider {
+            width: 80px;
+            height: 2px;
+            background: var(--gold-light);
+            margin: 20px auto;
         }
 
-        .scroll-hint {
-            margin-top: 40px;
-            font-size: 0.85rem;
-            color: rgba(255, 253, 247, 0.75);
-            animation: bounce 2s infinite;
+        .hero-date {
+            font-size: 1rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: 500;
+            color: #f4ece0;
         }
 
-        @keyframes bounce {
-            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
-            40% { transform: translateY(8px); }
-            60% { transform: translateY(4px); }
+        .scroll-down {
+            margin-top: 35px;
+            font-size: 0.78rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--gold-light);
+            animation: float 2.2s infinite ease-in-out;
         }
 
-        /* Container */
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(8px); }
+        }
+
+        /* Sections */
         .container {
-            max-width: 720px;
+            max-width: 860px;
             margin: 0 auto;
-            padding: 50px 20px;
+            padding: 70px 20px;
             text-align: center;
         }
 
-        .section-title {
-            font-family: 'Cinzel', serif;
-            font-size: 1.7rem;
+        .section-subtitle {
+            font-size: 0.78rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
             color: var(--gold);
-            margin-bottom: 25px;
-            letter-spacing: 1px;
+            font-weight: 600;
+            margin-bottom: 8px;
         }
 
-        /* Jubilee Cards */
-        .cards-wrapper {
-            display: flex;
-            flex-direction: column;
-            gap: 24px;
-            margin: 30px 0;
+        .section-title {
+            font-size: 2.2rem;
+            color: var(--dark);
+            margin-bottom: 18px;
+            font-weight: 600;
         }
 
-        .card {
+        .ornament {
+            width: 60px;
+            height: 2px;
+            background: var(--gold);
+            margin: 0 auto 40px;
+        }
+
+        /* Scroll Reveal Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Couple Cards with Photos */
+        .couples-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .couple-card {
             background: var(--cream);
-            border-radius: 16px;
-            padding: 32px 24px;
-            box-shadow: 0 10px 25px rgba(44, 36, 27, 0.08);
-            position: relative;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 12px 30px rgba(31, 27, 22, 0.08);
+            transition: transform 0.3s ease;
         }
 
-        .card.golden {
-            border: 2px solid var(--gold);
+        .couple-card:hover {
+            transform: translateY(-6px);
         }
 
-        .card.silver {
-            border: 2px solid var(--silver);
+        .couple-card.golden {
+            border-top: 5px solid var(--gold);
+        }
+
+        .couple-card.silver {
+            border-top: 5px solid var(--silver);
+        }
+
+        .couple-photo {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+            background: #e9e2d5;
+        }
+
+        .couple-info {
+            padding: 28px 22px;
         }
 
         .badge {
             display: inline-block;
-            padding: 5px 16px;
-            border-radius: 20px;
-            font-size: 0.8rem;
+            font-size: 0.72rem;
             font-weight: 600;
-            letter-spacing: 1px;
+            letter-spacing: 1.5px;
             text-transform: uppercase;
+            padding: 5px 14px;
+            border-radius: 20px;
             margin-bottom: 12px;
         }
 
         .golden .badge {
-            background: rgba(197, 155, 39, 0.15);
-            color: #96720f;
+            background: #f8efd9;
+            color: #936b17;
         }
 
         .silver .badge {
-            background: rgba(138, 149, 158, 0.18);
-            color: #525d66;
+            background: #eaedf0;
+            color: #4f5c66;
         }
 
         .couple-name {
-            font-family: 'Great Vibes', cursive;
-            font-size: 2.8rem;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.85rem;
+            font-weight: 600;
             color: var(--dark);
-            margin: 5px 0;
-            line-height: 1.2;
+            margin-bottom: 10px;
         }
 
-        .card p {
-            color: #63584b;
-            font-size: 0.95rem;
+        .couple-desc {
+            font-size: 0.92rem;
+            color: #635a50;
         }
 
         /* Countdown */
-        .countdown-box {
+        .countdown-section {
             background: var(--dark);
-            color: var(--cream);
-            border-radius: 16px;
-            padding: 30px 20px;
-            margin: 40px 0;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+            color: #fff;
+            padding: 60px 20px;
+            text-align: center;
         }
 
         .timer {
+            max-width: 650px;
+            margin: 30px auto 0;
             display: grid;
             grid-template-columns: repeat(4, 1fr);
-            gap: 12px;
-            margin-top: 20px;
+            gap: 14px;
         }
 
-        .time-unit {
-            background: rgba(255,255,255,0.08);
-            padding: 15px 5px;
+        .time-box {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(232, 207, 160, 0.3);
+            padding: 20px 10px;
             border-radius: 10px;
-            border: 1px solid rgba(243, 229, 171, 0.25);
         }
 
-        .time-unit span {
+        .time-box span {
             display: block;
-            font-family: 'Cinzel', serif;
-            font-size: 1.6rem;
-            font-weight: 700;
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            font-weight: 600;
             color: var(--gold-light);
         }
 
-        .time-unit label {
-            font-size: 0.72rem;
+        .time-box label {
+            font-size: 0.7rem;
+            letter-spacing: 2px;
             text-transform: uppercase;
-            letter-spacing: 1px;
-            color: #d7cebe;
+            color: #d8d0c3;
         }
 
-        /* Venue Section */
+        /* Venue Card */
         .venue-card {
             background: var(--cream);
             border-radius: 16px;
-            padding: 35px 25px;
-            border-top: 5px solid var(--gold);
-            box-shadow: 0 10px 25px rgba(44, 36, 27, 0.08);
+            padding: 45px 30px;
+            box-shadow: 0 12px 32px rgba(31, 27, 22, 0.08);
+            border: 1px solid #eadfcf;
+            max-width: 640px;
+            margin: 0 auto;
         }
 
-        .venue-item {
-            margin: 15px 0;
-            font-size: 1.05rem;
+        .venue-row {
+            margin: 20px 0;
         }
 
-        .venue-item strong {
+        .venue-row .label {
+            font-size: 0.75rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
             color: var(--gold);
-            font-family: 'Cinzel', serif;
+            font-weight: 600;
             display: block;
-            font-size: 0.9rem;
-            letter-spacing: 1px;
-            margin-bottom: 3px;
+            margin-bottom: 4px;
+        }
+
+        .venue-row .value {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.35rem;
+            color: var(--dark);
+            font-weight: 500;
         }
 
         .map-btn {
             display: inline-block;
-            margin-top: 22px;
-            padding: 12px 30px;
+            margin-top: 25px;
+            padding: 13px 34px;
             background: var(--gold);
             color: #fff;
             text-decoration: none;
             border-radius: 30px;
+            font-size: 0.9rem;
             font-weight: 500;
-            letter-spacing: 0.5px;
-            transition: transform 0.2s, background 0.2s;
+            letter-spacing: 1px;
+            transition: background 0.3s, transform 0.2s;
         }
 
         .map-btn:hover {
-            background: #a8821d;
+            background: #9c7222;
             transform: translateY(-2px);
         }
 
+        /* Footer */
         footer {
             background: var(--dark);
-            color: rgba(255, 253, 247, 0.8);
+            color: #dcd4c6;
             text-align: center;
-            padding: 30px 20px;
-            font-size: 0.9rem;
-            margin-top: 40px;
+            padding: 40px 20px;
+            font-size: 0.88rem;
         }
 
-        footer p.blessings {
-            font-family: 'Great Vibes', cursive;
-            font-size: 1.9rem;
+        footer h3 {
             color: var(--gold-light);
+            font-size: 1.6rem;
+            font-weight: 500;
             margin-bottom: 8px;
         }
 
-        @media (max-width: 480px) {
-            .hero h1 { font-size: 2.7rem; }
-            .couple-name { font-size: 2.3rem; }
-            .time-unit span { font-size: 1.3rem; }
+        /* Floating Music Button */
+        .music-btn {
+            position: fixed;
+            bottom: 22px;
+            right: 22px;
+            z-index: 999;
+            background: var(--dark);
+            color: var(--gold-light);
+            border: 1.5px solid var(--gold-light);
+            padding: 11px 18px;
+            border-radius: 30px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.8rem;
+            font-weight: 500;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.28);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: transform 0.2s;
+        }
+
+        .music-btn:hover {
+            transform: scale(1.05);
+        }
+
+        @media (max-width: 520px) {
+            .hero h1 { font-size: 2.3rem; }
+            .hero-box { padding: 32px 20px; }
+            .section-title { font-size: 1.8rem; }
+            .time-box span { font-size: 1.5rem; }
         }
     </style>
 </head>
 <body>
 
+    <!-- Background Music File -->
+    <!-- अपनी music.mp3 फ़ाइल GitHub में इसी index.html के साथ अपलोड कर दें -->
+    <audio id="bgMusic" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <button class="music-btn" id="musicToggle" onclick="toggleMusic()">
+        <span id="musicIcon">🎵</span>
+        <span id="musicText">Play Music</span>
+    </button>
+
     <!-- Hero Banner -->
     <section class="hero">
-        <p class="subtitle">Together With Their Family</p>
-        <h1>A Double Celebration</h1>
-        <p style="max-width: 500px; font-size: 1rem; color: #f1e9d9; margin-top: 8px;">
-            You are cordially invited to grace the auspicious occasion of the Golden &amp; Silver Jubilee celebrations.
-        </p>
-        <p class="date-banner">Friday, 5th February 2027 &bull; 6:00 PM</p>
-        <div class="scroll-hint">Scroll Down for Details &darr;</div>
+        <div class="hero-box">
+            <p class="hero-tag">Together With Our Family</p>
+            <h1>A Double Celebration</h1>
+            <p class="hero-names">
+                Hukam Singh &amp; Preeti (Golden Jubilee)<br>
+                Minesh &amp; Ashu (Silver Jubilee)
+            </p>
+            <div class="hero-divider"></div>
+            <p class="hero-date">Friday &bull; 5th February 2027 &bull; 6:00 PM</p>
+            <div class="scroll-down">Scroll Down &darr;</div>
+        </div>
     </section>
 
-    <!-- Main Content -->
-    <div class="container">
-        <h2 class="section-title">Celebrating Milestones of Love</h2>
+    <!-- Honoring Both Couples with Photos -->
+    <div class="container reveal">
+        <p class="section-subtitle">Celebrating Milestones of Love</p>
+        <h2 class="section-title">Golden &amp; Silver Jubilee</h2>
+        <div class="ornament"></div>
 
-        <div class="cards-wrapper">
-            <!-- Golden Jubilee Card -->
-            <div class="card golden">
-                <span class="badge">50th Golden Jubilee</span>
-                <div class="couple-name">Hukam Singh &amp; Preeti</div>
-                <p>Celebrating fifty glorious years of togetherness, love, and cherished memories.</p>
+        <div class="couples-grid">
+            <!-- Golden Jubilee Couple -->
+            <div class="couple-card golden">
+                <!-- अपनी फ़ोटो का नाम golden.jpg रखकर GitHub पर अपलोड करें -->
+                <img class="couple-photo" src="golden.jpg" alt="Hukam Singh & Preeti"
+                     onerror="this.src='https://via.placeholder.com/500x400/f3e5ab/2c241b?text=Add+golden.jpg+Photo';">
+                <div class="couple-info">
+                    <span class="badge">50th Golden Jubilee</span>
+                    <div class="couple-name">Hukam Singh &amp; Preeti</div>
+                    <p class="couple-desc">Fifty glorious years of love, wisdom, togetherness, and endless blessings.</p>
+                </div>
             </div>
 
-            <!-- Silver Jubilee Card -->
-            <div class="card silver">
-                <span class="badge">25th Silver Jubilee</span>
-                <div class="couple-name">Minesh &amp; Ashu</div>
-                <p>Celebrating twenty-five wonderful years of companionship, joy, and partnership.</p>
+            <!-- Silver Jubilee Couple -->
+            <div class="couple-card silver">
+                <!-- अपनी फ़ोटो का नाम silver.jpg रखकर GitHub पर अपलोड करें -->
+                <img class="couple-photo" src="silver.jpg" alt="Minesh & Ashu"
+                     onerror="this.src='https://via.placeholder.com/500x400/e3e7eb/2c241b?text=Add+silver.jpg+Photo';">
+                <div class="couple-info">
+                    <span class="badge">25th Silver Jubilee</span>
+                    <div class="couple-name">Minesh &amp; Ashu</div>
+                    <p class="couple-desc">Twenty-five wonderful years of companionship, laughter, and shared dreams.</p>
+                </div>
             </div>
         </div>
+    </div>
 
-        <!-- Countdown Timer -->
-        <div class="countdown-box">
-            <p class="subtitle" style="margin-bottom: 5px;">Counting Down To The Celebration</p>
-            <div class="timer" id="countdown">
-                <div class="time-unit"><span id="days">00</span><label>Days</label></div>
-                <div class="time-unit"><span id="hours">00</span><label>Hours</label></div>
-                <div class="time-unit"><span id="minutes">00</span><label>Minutes</label></div>
-                <div class="time-unit"><span id="seconds">00</span><label>Seconds</label></div>
-            </div>
+    <!-- Countdown Timer -->
+    <section class="countdown-section reveal">
+        <p class="section-subtitle" style="color: var(--gold-light);">Save The Date</p>
+        <h2 class="section-title" style="color: #fff;">Counting Down The Moments</h2>
+        <div class="timer" id="countdown">
+            <div class="time-box"><span id="days">00</span><label>Days</label></div>
+            <div class="time-box"><span id="hours">00</span><label>Hours</label></div>
+            <div class="time-box"><span id="minutes">00</span><label>Minutes</label></div>
+            <div class="time-box"><span id="seconds">00</span><label>Seconds</label></div>
         </div>
+    </section>
 
-        <!-- Venue & Timing -->
+    <!-- Venue Details -->
+    <div class="container reveal">
+        <p class="section-subtitle">Where &amp; When</p>
         <h2 class="section-title">Event Details &amp; Venue</h2>
+        <div class="ornament"></div>
+
         <div class="venue-card">
-            <div class="venue-item">
-                <strong>Date &amp; Day</strong>
-                Friday, 5th February 2027
+            <div class="venue-row">
+                <span class="label">Date &amp; Day</span>
+                <span class="value">Friday, 5th February 2027</span>
             </div>
-            <div class="venue-item">
-                <strong>Time</strong>
-                6:00 PM Onwards
+            <div class="venue-row">
+                <span class="label">Time</span>
+                <span class="value">6:00 PM Onwards</span>
             </div>
-            <div class="venue-item">
-                <strong>Venue &amp; Hall</strong>
-                Nand Utsav &mdash; <em>"Nand Utsav Grand"</em>
+            <div class="venue-row">
+                <span class="label">Venue &amp; Hall</span>
+                <span class="value">Nand Utsav &mdash; "Nand Utsav Grand"</span>
             </div>
-            <div class="venue-item">
-                <strong>Address</strong>
-                Tigaon Road, Near Aggrawal College, Ballabgarh
+            <div class="venue-row">
+                <span class="label">Address</span>
+                <span class="value" style="font-size: 1.15rem;">Tigaon Road, Near Aggrawal College, Ballabgarh</span>
             </div>
             <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Nand+Utsav+Tigaon+Road+Near+Aggrawal+College+Ballabgarh" target="_blank" rel="noopener noreferrer">
                 Open in Google Maps
@@ -332,34 +479,64 @@
 
     <!-- Footer -->
     <footer>
-        <p class="blessings">Your presence is our greatest blessing</p>
-        <p>With Warm Regards &amp; Love</p>
+        <h3>Your presence is our greatest blessing</h3>
+        <p>With Warm Regards &amp; Love from the Entire Family</p>
     </footer>
 
-    <!-- Live Countdown Script -->
     <script>
+        // Live Countdown
         const eventDate = new Date("February 5, 2027 18:00:00").getTime();
-
-        const timer = setInterval(function() {
+        setInterval(function() {
             const now = new Date().getTime();
             const distance = eventDate - now;
 
             if (distance < 0) {
-                clearInterval(timer);
-                document.getElementById("countdown").innerHTML = "<p style='grid-column: span 4; color: #f3e5ab; font-size: 1.1rem;'>The Celebration Has Begun!</p>";
+                document.getElementById("countdown").innerHTML = "<p style='grid-column: span 4; color: #e8cfa0; font-size: 1.2rem;'>The Celebration Has Begun!</p>";
                 return;
             }
 
-            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
-            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
-            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
-
-            document.getElementById("days").innerText = days;
-            document.getElementById("hours").innerText = hours.toString().padStart(2, '0');
-            document.getElementById("minutes").innerText = minutes.toString().padStart(2, '0');
-            document.getElementById("seconds").innerText = seconds.toString().padStart(2, '0');
+            document.getElementById("days").innerText = Math.floor(distance / (1000 * 60 * 60 * 24));
+            document.getElementById("hours").innerText = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)).toString().padStart(2, '0');
+            document.getElementById("minutes").innerText = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60)).toString().padStart(2, '0');
+            document.getElementById("seconds").innerText = Math.floor((distance % (1000 * 60)) / 1000).toString().padStart(2, '0');
         }, 1000);
+
+        // Music Play / Pause
+        const bgMusic = document.getElementById("bgMusic");
+        const musicText = document.getElementById("musicText");
+        const musicIcon = document.getElementById("musicIcon");
+        let isPlaying = false;
+
+        function toggleMusic() {
+            if (isPlaying) {
+                bgMusic.pause();
+                musicText.innerText = "Play Music";
+                musicIcon.innerText = "🎵";
+                isPlaying = false;
+            } else {
+                bgMusic.play().then(() => {
+                    musicText.innerText = "Pause Music";
+                    musicIcon.innerText = "⏸️";
+                    isPlaying = true;
+                }).catch(() => {
+                    alert("Please upload 'music.mp3' in your GitHub repository to enable background music.");
+                });
+            }
+        }
+
+        // Smooth Scroll Reveal Animation
+        function revealOnScroll() {
+            const reveals = document.querySelectorAll(".reveal");
+            for (let i = 0; i < reveals.length; i++) {
+                const windowHeight = window.innerHeight;
+                const elementTop = reveals[i].getBoundingClientRect().top;
+                if (elementTop < windowHeight - 80) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+        window.addEventListener("scroll", revealOnScroll);
+        window.addEventListener("load", revealOnScroll);
     </script>
 
 </body>
